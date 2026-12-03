@@ -8,7 +8,7 @@
 
 
 ## REQUIREMENTS:
-###   ●	Virtual lab.
+###   ●	Virtual lab software.
 ###   ●	Processor: Minimum 1.5 GHz
 ###   ●	RAM: Minimum 512 MB
 ###   ●	Operating System: Windows XP, Windows Vista, Windows 7, Windows 8 or higher.
@@ -28,11 +28,9 @@ Vx=Velocity of x with respect to ground
 Va=100 mm/s     ω3=0.43rad/s
 Vba=25.57 mm/s
 Vb=-88.76 mm/s
-Variables
 
 
-
-## Output
+### Output
 <img width="1915" height="1020" alt="Screenshot 2026-12-03 104523" src="https://github.com/user-attachments/assets/c961f111-ffa7-4430-9e48-0da8ddda7409" />
 
 <img width="1915" height="1020" alt="Screenshot 2026-12-03 104534" src="https://github.com/user-attachments/assets/78d8398c-8527-45a9-bd88-deaca7e7d625" />
